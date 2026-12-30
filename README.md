@@ -99,16 +99,16 @@ goal: Engineering scalable backend systems and intelligent full-stack applicatio
 
 <div align="center">
 
-<img height="185em" src="https://github-readme-stats.vercel.app/api?username=Naresh7143&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=080B16&title_color=FF8A24&icon_color=38BDF8&text_color=E2E8F0" alt="GitHub Stats" />
-<img height="185em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naresh7143&layout=compact&langs_count=8&hide_border=true&bg_color=080B16&title_color=FF8A24&text_color=E2E8F0" alt="Top Languages" />
+<img height="185em" src="https://github-readme-stats-fast.vercel.app/api?username=Naresh7143-reddy&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=080B16&title_color=FF8A24&icon_color=38BDF8&text_color=E2E8F0" alt="GitHub Stats" />
+<img height="185em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Naresh7143-reddy&layout=compact&langs_count=8&hide_border=true&bg_color=080B16&title_color=FF8A24&text_color=E2E8F0" alt="Top Languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Naresh7143&hide_border=true&background=080B16&ring=FF8A24&fire=FF8A24&currStreakLabel=FF8A24&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=Naresh7143-reddy&hide_border=true&background=080B16&ring=FF8A24&fire=FF8A24&currStreakLabel=FF8A24&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Naresh7143&bg_color=080B16&color=FF8A24&line=38BDF8&point=A855F7&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Naresh7143-reddy&bg_color=080B16&color=FF8A24&line=38BDF8&point=A855F7&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
 
 </div>
 
@@ -118,9 +118,9 @@ goal: Engineering scalable backend systems and intelligent full-stack applicatio
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Naresh7143/Naresh7143/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Naresh7143/Naresh7143/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Naresh7143/Naresh7143/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Naresh7143-reddy/Naresh7143-reddy/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Naresh7143-reddy/Naresh7143-reddy/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Naresh7143-reddy/Naresh7143-reddy/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
 
@@ -139,7 +139,7 @@ goal: Engineering scalable backend systems and intelligent full-stack applicatio
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Naresh7143&label=PROFILE+VIEWS&color=FF8A24&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=Naresh7143-reddy&label=PROFILE+VIEWS&color=FF8A24&style=for-the-badge" alt="Profile Views" />
 
 <br/><br/>
 
